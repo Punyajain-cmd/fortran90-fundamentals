@@ -1,4 +1,4 @@
-# My-Fortran-Codes
+# fortran90-fundamentals
 
 Introductory Fortran 90 programs written while learning the language: data types, operators, relational and logical operators, loops, strings and arrays, and two small geometry problems.
 
