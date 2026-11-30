@@ -1,0 +1,5 @@
+# Compiled Fortran / Windows binaries
+*.exe
+*.o
+*.mod
+*.obj
