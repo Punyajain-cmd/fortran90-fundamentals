@@ -11,10 +11,10 @@ Introductory Fortran 90 programs written while learning the language: data types
 | [`RelationalAndLogicalOPs.f90`](RelationalAndLogicalOPs.f90) | Relational and logical operators |
 | [`Loops.f90`](Loops.f90) | `do` loops and integer kinds |
 | [`CharactersAndArray.f90`](CharactersAndArray.f90) | Character variables and arrays |
-| [`AeraOfTriangle.f90`](AeraOfTriangle.f90) | Area of a triangle from its sides (Heron's formula) |
+| [`AreaOfTriangle.f90`](AreaOfTriangle.f90) | Area of a triangle from its sides (Heron's formula) |
 | [`DistanceOfaPoint.f90`](DistanceOfaPoint.f90) | Quadrant and distance of a point |
 
-The `.exe` files are Windows builds of the same programs.
+Build with `gfortran`. Compiled binaries (`*.exe`, object files) are gitignored and not committed.
 
 ## Build and run
 
@@ -25,4 +25,8 @@ gfortran Loops.f90 -o loops
 
 ## Author
 
-Punya Malaiya Jain, IIT Madras · https://punyajain.vercel.app
+Punya Malaiya Jain, IIT Madras · https://punya-personal-site.vercel.app
+
+## License
+
+MIT License, see [`LICENSE`](LICENSE). © 2026 Punya Malaiya Jain.
